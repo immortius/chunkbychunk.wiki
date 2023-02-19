@@ -12,6 +12,7 @@ Sky dimension data has the following structure:
   * ```normal```: the chunks will be completely empty.
   * ```sealed```: the chunks will be replaced with a bedrock heightmap with no other features.
   * ```nether```: the chunks will have a bedrock ceiling in line with the nether's usual ceiling and a floor of lava.
+* ```sealBlock``` - the block id of the the block to fill in sealed chunks with (and to replace when spawning a chunk). Defaults to bedrock. 
 * ```initialChunks``` - How many chunks will initially spawn in the dimension.
 * ```synchToDimensions``` - A list of dimension ids that, when a chunk is spawned in them, equivalent chunks will be spawned in this dimension. This is subject to dimensional scaling (e.g. if the nether is synched to the overworld, an 8x8 square of chunks in the overworld all link to the same chunk in the nether).
 * ```biomeThemes``` - A mapping of biome theme names to biome ids for this dimension. Each themed chunk spawner is tied to one of these themes - the ones provided in ChunkByChunk are plains, snow, desert, swamp, badlands, forest, savanna, rocky, jungle and mushroom. These mappings are used to generate theme-specific generation dimensions for this dimension.
