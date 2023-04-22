@@ -12,7 +12,7 @@ In both cases the configuration has the same format - it is a toml ([Tom's Obvio
 
 ```seal_world``` - true | false - if true, the overworld will be generated as a bedrock heightmap. Otherwise the overworld will be generated as an empty skyworld.
 
-```synch_nether_chunk_spawn``` - true | false - if true, the nether will spawn chunks synchronized with those being spawned in the overworld. That is, whenever an overworld chunk is spawned the overworld chunk that it would connect to in the nether will be spawned if missing. If false then then the nether will be empty except for an initial chunk and need to be built out with chunk spawners.
+```synch_nether_chunk_spawn``` - true | false - if true, the nether will spawn chunks synchronized with those being spawned in the overworld. That is, whenever an overworld chunk is spawned the overworld chunk that it would connect to in the nether will be spawned if missing. If false then then the nether will be empty and needs to be built out with chunk spawners.
 
 ```spawn_new_chunk_chest``` - true | false - if true, enables the spawning of a chest at the bottom of chunks containing items as configured below.
 
